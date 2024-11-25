@@ -1,5 +1,3 @@
-Welcome to the Veebilehe-projekt wiki!
-
 # Projekti wiki Githubis vms keskkonnas sisaldab:
 
 Mida veebileht tutvustab või mis on selle lehe eesmärk?\
